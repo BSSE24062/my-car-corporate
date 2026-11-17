@@ -2,6 +2,7 @@
   "nav": {
     "home": "Home",
     "services": "Services",
+    "blog": "Blog",
     "corporate": "Corporate",
     "fleet": "Fleet",
     "sydney": "Destinations",
@@ -251,6 +252,7 @@
     "tagline": "Executive Chauffeur & Airport Transfers",
     "brand_desc": "Executive chauffeur transportation across Australia — defined by discretion, flight monitoring, punctual drivers, and pristine fleet presentation.",
     "services_title": "Our Services",
+    "blog_title": "Travel Journal & Blog",
     "fleet_title": "Fleet & Capacities",
     "concierge_title": "Direct Concierge",
     "reserve_label": "Reserve a Ride / Quotes",

@@ -127,5 +127,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
         },
       },
     },
+    {
+      url: `${BASE_URL}/blog`,
+      lastModified: currentDate,
+      changeFrequency: 'daily',
+      priority: 0.9,
+      alternates: {
+        languages: {
+          'en-AU': `${BASE_URL}/blog`,
+          'x-default': `${BASE_URL}/blog`,
+        },
+      },
+    },
   ];
 }

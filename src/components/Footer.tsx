@@ -68,6 +68,7 @@ const Footer = () => {
               <li><a href="/services/weddings"><ChevronRight size={14} /> {t('services.wedding_title', 'Wedding Transport')}</a></li>
               <li><a href="/services/private-aviation-fbo"><ChevronRight size={14} /> {t('services.private_aviation_title', 'Private Aviation / FBO')}</a></li>
               <li><a href="/services/interstate-transfers"><ChevronRight size={14} /> {t('services.interstate_title', 'Interstate Transfers')}</a></li>
+              <li><a href="/blog"><ChevronRight size={14} /> {t('footer.blog_title', 'Travel Journal & Blog')}</a></li>
             </ul>
           </div>
 

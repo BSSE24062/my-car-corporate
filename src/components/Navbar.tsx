@@ -77,6 +77,7 @@ const Navbar = () => {
       <div className={`${styles.navLinks} ${menuOpen ? styles.showMenu : ''}`}>
         <a href="/" onClick={(e) => handleNavClick(e, '#')}>{t('nav.home', 'Home')}</a>
         <a href="/services" onClick={(e) => { setMenuOpen(false); }}>{t('nav.services', 'Services')}</a>
+        <a href="/blog" onClick={() => { setMenuOpen(false); }}>{t('nav.blog', 'Blog')}</a>
         <a href="/#corporate" onClick={(e) => handleNavClick(e, '#corporate')}>{t('nav.corporate', 'Corporate')}</a>
         <a href="/#fleet" onClick={(e) => handleNavClick(e, '#fleet')}>{t('nav.fleet', 'Fleet')}</a>
         <a href="/#sydney" onClick={(e) => handleNavClick(e, '#sydney')}>{t('nav.sydney', 'Destinations')}</a>
