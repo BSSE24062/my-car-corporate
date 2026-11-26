@@ -68,10 +68,18 @@ const SORO_DARK_CSS = `
     box-shadow: 0 24px 60px rgba(0,0,0,0.6) !important;
   }
 
-  /* Card text area padding — space between border and content */
+  /* Card text area padding — space between border and ALL sides of content */
   #soro-blog article > div,
   #soro-blog li > div {
-    padding: 20px 22px 24px !important;
+    padding: 18px 28px 24px 24px !important;
+  }
+
+  /* Right-side text section in horizontal card layout (text next to thumbnail) */
+  #soro-blog article > div:not(:first-child),
+  #soro-blog li > div:not(:first-child) {
+    padding: 20px 28px 22px 22px !important;
+    flex: 1 !important;
+    min-width: 0 !important;
   }
 
   /* ── ALL TEXT COLOURS ── */
@@ -149,12 +157,26 @@ const SORO_DARK_CSS = `
   }
 
   /* ── ARTICLE DETAIL VIEW ── */
-  /* Root container of single article — no gold border, generous breathing room */
+  /* Root container of single article — no gold border, top padding for breathing room */
   #soro-blog > div {
     background: transparent !important;
     border: none !important;
     border-radius: 0 !important;
+    padding: 12px 0 0 0 !important;
+  }
+
+  /* "← All Articles" button wrapper — space above & below, never full-width */
+  #soro-blog > div > div:first-child {
     padding: 0 !important;
+    margin-bottom: 24px !important;
+    border: none !important;
+    background: transparent !important;
+  }
+  #soro-blog > div > div:first-child button,
+  #soro-blog > div > button:first-of-type {
+    display: inline-flex !important;
+    width: auto !important;
+    margin-bottom: 0 !important;
   }
 
   /* Article detail title */
